@@ -14,10 +14,7 @@ public class EventHubPage {
 
     private By headerTitle = By.xpath("//span[normalize-space()='EventHub']");
 
-    private By browseEventsButton = By.xpath("//a[.//span[normalize-space()='Browse Events']]");
-    // Example future locators (extend later)
-    // private By createEventButton = By.id("create-event");
-    // private By searchInput = By.cssSelector("input[type='search']");
+    private By browseEventsButton = By.xpath("//a[.//span[normalize-space()='Browse']]");
 
     // =======================
 

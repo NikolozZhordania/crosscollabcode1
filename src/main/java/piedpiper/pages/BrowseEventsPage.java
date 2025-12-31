@@ -33,12 +33,12 @@ public class BrowseEventsPage {
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
     }
 
-
     // Getter//Setter
 
     public String getBrowseEventsHeaderText() {
         return driver.findElement(browseEventsHeader).getText();
     }
+
 
 
     // Actions
@@ -59,7 +59,7 @@ public class BrowseEventsPage {
             for (WebElement card : cards) {
                 try {
                     // Read available slots
-                    String slotsText = card.findElement(slotsLeft).getText(); // e.g., "5 slots left"
+                    String slotsText = card.findElement(slotsLeft).getText();
                     int slots = extractSlots(slotsText);
 
                     if (slots > 0) {
@@ -98,9 +98,7 @@ public class BrowseEventsPage {
 
 
     // Helper
-
     private int extractSlots(String slotsText) {
-        // Assuming slotsText like "5 slots left"
         try {
             return Integer.parseInt(slotsText.replaceAll("[^0-9]", ""));
         } catch (Exception e) {

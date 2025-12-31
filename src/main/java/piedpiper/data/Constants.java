@@ -6,4 +6,5 @@ public class Constants {
     public static final String USER_EMAIL = "test@test.com";
     public static final String USER_PASSWORD = "Aa123123@";
     public static final String BROWSE_EVENTS = "Browse Events";
+    public static final String STATUS_REGISTERED = "Registered";
 }

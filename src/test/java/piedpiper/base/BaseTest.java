@@ -22,7 +22,7 @@ public class BaseTest {
         ChromeOptions options = new ChromeOptions();
         options.addArguments("start-maximized");
 
-        this.driver = new ChromeDriver(options); // ✅ FIX
+        this.driver = new ChromeDriver(options);
         driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
         driver.get(LOG_IN_PAGE);
     }

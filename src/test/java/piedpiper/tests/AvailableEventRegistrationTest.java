@@ -51,8 +51,8 @@ public class AvailableEventRegistrationTest extends BaseTest {
         // 6. Click Register on Event Details Page
         detailsPage.clickRegister();
         Assert.assertEquals(detailsPage.getEventTitle(), registeredEvent);
-        // 7. Verify registration success (toast or confirmation page)
-        // Assert.assertTrue(detailsPage.isRegistrationSuccessToastVisible(), "Registration failed!");
+        // 7. Verify registration success
+        Assert.assertEquals(detailsPage.getStatusDisplay(), STATUS_REGISTERED);
     }
 }
 
